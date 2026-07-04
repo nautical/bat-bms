@@ -33,3 +33,8 @@ discharge-on, reboot, shutdown, sleep
 ## Safety
 
 Commands can change battery charge/discharge state or put the BMS to sleep. The script requires `--confirm I_UNDERSTAND` before sending control commands.
+
+## AxePloit
+
+For security audits, protocol reviews, or custom tooling, contact us at [axeploit.com](https://axeploit.com).
+
